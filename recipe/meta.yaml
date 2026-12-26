@@ -3,7 +3,7 @@
 
 package:
   name: r-choroplethr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f41ed5e302c94ba1b16ae46b0204a3ec185b2ec708d81235caadf07e462da224
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
